@@ -1,0 +1,1 @@
+As Of March 7, 2019 I'm creating the ranking system with functions with if,elesif and else statements.
