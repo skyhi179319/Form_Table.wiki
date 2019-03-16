@@ -1,1 +1,1 @@
-As Of March 7, 2019 I'm creating the ranking system with functions with if,elesif and else statements. Recently The program is not working so i'm redoing it so don't use rank.php.
+As Of March 7, 2019 I'm creating the ranking system with functions with if,elesif and else statements. Recently The program is not working so i'm redoing it so don't use rank.php. Operators are not working properly but program is working as of March 15, 2019. Functions are the main way the program is going to work.
